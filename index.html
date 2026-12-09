@@ -26,6 +26,10 @@ h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:900;letter-spacing:-.02em;margin
 .cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:6px}
 .cast div{background:#F2E9FF;border-radius:12px;padding:10px 12px}
 .cast b{display:block}
+.stars{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:14px}
+.stars figure{background:#F2E9FF;border:3px solid var(--k);border-radius:16px;overflow:hidden}
+.stars img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#e9e2f7}
+.stars figcaption{padding:10px 12px}.stars b{display:block;font-size:1.1rem}
 a.mail{color:var(--p);font-weight:800}
 footer{margin-top:40px;font-size:.85rem}
 </style>
@@ -49,10 +53,12 @@ footer{margin-top:40px;font-size:.85rem}
 
 <section class="card" aria-labelledby="cast">
 <h2 id="cast">Meet the cast</h2>
+<div class="stars">
+<figure><img src="https://cdn.lupa.art/processed/2632be5a-854d-48a4-b301-f1a7cbddc440/ad93ad51-8a41-4c1c-ae24-ac096050e80a.png" alt="Abe, a bearded new dad in a black turtleneck" loading="lazy"><figcaption><b>Abe</b>New dad. Told to wait outside. Never just waits.</figcaption></figure>
+<figure><img src="https://cdn.lupa.art/processed/2632be5a-854d-48a4-b301-f1a7cbddc440/ab5f28e6-04fa-47df-bb52-ea4c756997d9.png" alt="Eva, a first-time mom in a denim jacket and black glasses" loading="lazy"><figcaption><b>Eva</b>First-time mom. Has read every parenting article ever written.</figcaption></figure>
+<figure><img src="https://cdn.lupa.art/processed/2632be5a-854d-48a4-b301-f1a7cbddc440/d6fe7faa-1302-47b4-94fb-3179f70c8da2.png" alt="Ivar, a wide-eyed baby in a bear-ear beanie" loading="lazy"><figcaption><b>Ivar</b>The baby. Huge eyes. Bigger opinions.</figcaption></figure>
+</div>
 <div class="cast">
-<div><b>Abe</b>New dad. Told to wait outside. Never just waits.</div>
-<div><b>Eva</b>First-time mom. Has read every parenting article ever written.</div>
-<div><b>Ivar</b>The baby. Huge eyes. Bigger opinions.</div>
 <div><b>Ray</b>Dad of three. Owns three strollers. Has seen everything.</div>
 <div><b>Jess</b>Second baby. Calm, dry, unbothered.</div>
 <div><b>Denise</b>Baby number four. Nothing surprises her.</div>
