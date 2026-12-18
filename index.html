@@ -3,79 +3,218 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Outside the Mother's Room</title>
+<title>Outside the Mother's Room | Animated comedy about new parents</title>
 <meta name="description" content="Inside: the moms. Outside: total chaos. An animated comedy about new parents at the mall. New episode every day.">
+<meta name="theme-color" content="#FFE10A">
+<link rel="canonical" href="https://outsidethemothersroom.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://outsidethemothersroom.github.io/">
 <meta property="og:title" content="Outside the Mother's Room">
 <meta property="og:description" content="Inside: the moms. Outside: total chaos. New episode every day.">
+<meta property="og:image" content="https://outsidethemothersroom.github.io/img/abe.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23FFE10A'/%3E%3Ccircle cx='50' cy='50' r='30' fill='%237A2FF0' stroke='%23111' stroke-width='5'/%3E%3C/svg%3E">
 <style>
-:root{--y:#FFE10A;--p:#7A2FF0;--k:#111;--w:#fff}
+:root{--y:#FFE10A;--p:#7A2FF0;--pl:#F2E9FF;--k:#111;--w:#fff;--muted:#4a4a4a}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--y);color:var(--k);line-height:1.5}
-main{max-width:760px;margin:0 auto;padding:40px 20px 60px;text-align:center}
-.logo{width:min(320px,80vw);height:auto;border-radius:32px;border:6px solid var(--k);box-shadow:10px 10px 0 var(--k)}
-h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:900;letter-spacing:-.02em;margin:32px 0 8px;text-transform:uppercase}
-.tag{font-size:1.25rem;font-weight:700}
-.lead{max-width:560px;margin:16px auto 0;font-size:1.05rem}
-.card{background:var(--w);border:4px solid var(--k);border-radius:20px;box-shadow:8px 8px 0 var(--k);padding:26px 22px;margin-top:36px;text-align:left}
-.card h2{font-size:1.3rem;font-weight:900;text-transform:uppercase;margin-bottom:12px}
-.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.links a{display:block;text-align:center;background:var(--p);color:var(--w);font-weight:800;text-decoration:none;padding:14px 10px;border:3px solid var(--k);border-radius:14px;transition:transform .1s}
-.links a:hover,.links a:focus{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--k)}
-.pill{display:inline-block;background:var(--p);color:var(--w);font-weight:800;padding:4px 12px;border-radius:999px;font-size:.85rem;margin-bottom:10px}
-.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:6px}
-.cast div{background:#F2E9FF;border-radius:12px;padding:10px 12px}
-.cast b{display:block}
-.stars{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:14px}
-.stars figure{background:#F2E9FF;border:3px solid var(--k);border-radius:16px;overflow:hidden}
-.stars img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#e9e2f7}
-.stars figcaption{padding:10px 12px}.stars b{display:block;font-size:1.1rem}
-a.mail{color:var(--p);font-weight:800}
-footer{margin-top:40px;font-size:.85rem}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;background:var(--y);color:var(--k);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(255,225,10,.94);backdrop-filter:blur(6px);border-bottom:3px solid var(--k)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-weight:900;text-transform:uppercase;letter-spacing:-.01em;text-decoration:none;font-size:1rem;white-space:nowrap}
+.nav ul{display:flex;gap:6px;list-style:none}
+.nav ul a{display:block;text-decoration:none;font-weight:700;font-size:.92rem;padding:8px 12px;border-radius:999px}
+.nav ul a:hover{background:var(--k);color:var(--y)}
+.nav .cta{background:var(--p);color:var(--w);border:2px solid var(--k)}
+
+/* hero */
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;background:var(--k);color:var(--y);font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:900;line-height:1.02;letter-spacing:-.03em;text-transform:uppercase;margin:18px 0 14px}
+.tag{font-size:clamp(1.15rem,2.4vw,1.45rem);font-weight:800;color:var(--p)}
+.lead{margin-top:14px;font-size:1.08rem;max-width:520px;color:#222}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;padding:14px 22px;border:3px solid var(--k);border-radius:14px;box-shadow:5px 5px 0 var(--k);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--k)}
+.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--k)}
+.btn-p{background:var(--p);color:var(--w)}
+.btn-w{background:var(--w)}
+.logo{width:100%;max-width:400px;height:auto;justify-self:center;border-radius:36px;border:6px solid var(--k);box-shadow:12px 12px 0 var(--k)}
+
+/* sections */
+section{padding:72px 0}
+.alt{background:var(--w);border-top:3px solid var(--k);border-bottom:3px solid var(--k)}
+.head{max-width:620px;margin-bottom:36px}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1.05}
+.head p{margin-top:10px;color:var(--muted);font-size:1.05rem}
+
+/* platforms */
+.platforms{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.platforms a{display:flex;flex-direction:column;gap:4px;padding:20px;background:var(--w);border:3px solid var(--k);border-radius:18px;text-decoration:none;box-shadow:5px 5px 0 var(--k);transition:transform .12s,box-shadow .12s}
+.platforms a:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--k)}
+.platforms b{font-size:1.15rem}
+.platforms span{font-size:.88rem;color:var(--muted)}
+.platforms svg{width:28px;height:28px;margin-bottom:6px}
+
+/* cast */
+.group{font-size:.82rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--p);margin:8px 0 14px}
+.group:not(:first-of-type){margin-top:40px}
+.cast{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cast figure{display:flex;flex-direction:column;background:var(--pl);border:3px solid var(--k);border-radius:20px;overflow:hidden;box-shadow:6px 6px 0 var(--k)}
+.cast img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;background:#e9e2f7}
+.cast figcaption{flex:1;padding:16px 18px 18px;background:var(--w);border-top:3px solid var(--k)}
+.cast b{display:block;font-size:1.4rem;font-weight:900;color:var(--p);line-height:1.1}
+.role{display:block;font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin:4px 0 8px}
+.cast p{font-size:.97rem;color:#333}
+
+/* premise */
+.premise{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.premise div{background:var(--w);border:3px solid var(--k);border-radius:18px;padding:22px}
+.premise h3{font-size:1.05rem;font-weight:900;text-transform:uppercase;margin-bottom:6px}
+.premise p{color:#333;font-size:.97rem}
+
+/* shop */
+.shop{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;background:var(--k);color:var(--w);border-radius:24px;padding:40px;box-shadow:10px 10px 0 var(--p)}
+.shop h2{color:var(--y)}
+.shop p{margin-top:10px;color:#ddd;max-width:540px}
+.pill{display:inline-block;background:var(--p);color:var(--w);font-weight:800;padding:5px 12px;border-radius:999px;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
+.shop .btn{background:var(--y);color:var(--k);border-color:var(--y);box-shadow:5px 5px 0 var(--p)}
+
+footer{padding:40px 0 48px;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{font-weight:800;color:var(--p)}
+footer small{display:block;color:#333}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;text-align:center}
+  .lead{margin-left:auto;margin-right:auto}
+  .btns{justify-content:center}
+  .logo{max-width:300px;grid-row:1}
+  .platforms{grid-template-columns:repeat(2,1fr)}
+  .cast{grid-template-columns:repeat(2,1fr)}
+  .premise{grid-template-columns:1fr}
+  .shop{grid-template-columns:1fr;padding:30px}
+  .nav ul li:not(:last-child){display:none}
+}
+@media (max-width:520px){
+  .cast{grid-template-columns:1fr 1fr;gap:12px}
+  .cast b{font-size:1.15rem}
+  .cast p{font-size:.88rem}
+  .cast figcaption{padding:12px}
+  section{padding:56px 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<main>
-<svg xmlns="http://www.w3.org/2000/svg" class="logo" role="img" aria-label="Outside the Mother's Room logo" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="#FFE10A"/><g transform="translate(512,300) rotate(0) scale(0.882)"><circle cx="0" cy="0" r="170" fill="#7A2FF0" stroke="#111111" stroke-width="14"/><path d="M-92,-30 A34,34 0 0 0 -24,-30 Z" fill="#FFFFFF" stroke="#111111" stroke-width="10" stroke-linejoin="round"/><circle cx="-58" cy="-18" r="11" fill="#111111"/><path d="M-90,-30 L-26,-30" stroke="#111111" stroke-width="12" stroke-linecap="round"/><path d="M24,-30 A34,34 0 0 0 92,-30 Z" fill="#FFFFFF" stroke="#111111" stroke-width="10" stroke-linejoin="round"/><circle cx="58" cy="-18" r="11" fill="#111111"/><path d="M26,-30 L90,-30" stroke="#111111" stroke-width="12" stroke-linecap="round"/><path d="M-86,10 Q-58,24 -30,10" fill="none" stroke="#111111" stroke-width="7" stroke-linecap="round" opacity="0.8"/><path d="M30,10 Q58,24 86,10" fill="none" stroke="#111111" stroke-width="7" stroke-linecap="round" opacity="0.8"/><path d="M-96,-66 Q-62,-82 -28,-70" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round"/><path d="M26,-86 Q62,-108 98,-84" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round"/><path d="M-52,74 Q8,104 66,56" fill="none" stroke="#111111" stroke-width="13" stroke-linecap="round"/><path d="M58,48 Q72,58 68,74" fill="none" stroke="#111111" stroke-width="10" stroke-linecap="round"/><path d="M128,-92 Q146,-60 128,-50 Q110,-60 128,-92 Z" fill="#FFFFFF" stroke="#111111" stroke-width="7" stroke-linejoin="round"/></g><g transform="translate(300,200) rotate(-10) scale(0.8)"><polyline points="-30,-50 10,-14 -14,4 30,50" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(724,200) rotate(10) scale(0.8)"><polyline points="-30,-50 10,-14 -14,4 30,50" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(268,330) rotate(-25) scale(0.48)"><circle cx="0" cy="-70" r="34" fill="none" stroke="#111111" stroke-width="12"/><ellipse cx="0" cy="-8" rx="78" ry="44" fill="#7A2FF0" stroke="#111111" stroke-width="10"/><circle cx="0" cy="-10" r="16" fill="#FFE10A" stroke="#111111" stroke-width="7"/><path d="M-22,36 Q-26,88 0,92 Q26,88 22,36 Z" fill="#FFFFFF" stroke="#111111" stroke-width="10" stroke-linejoin="round"/></g><g transform="translate(758,335) rotate(18) scale(0.45)"><path d="M-12,-118 Q0,-150 12,-118 L18,-92 L-18,-92 Z" fill="#FFFFFF" stroke="#111111" stroke-width="10" stroke-linejoin="round"/><rect x="-38" y="-96" width="76" height="30" rx="10" fill="#7A2FF0" stroke="#111111" stroke-width="10"/><rect x="-46" y="-66" width="92" height="170" rx="28" fill="#FFFFFF" stroke="#111111" stroke-width="10"/><rect x="-38" y="10" width="76" height="86" rx="20" fill="#F2E9FF" stroke="none"/><line x1="-46" y1="-20" x2="-22" y2="-20" stroke="#111111" stroke-width="7" stroke-linecap="round"/><line x1="-46" y1="10" x2="-14" y2="10" stroke="#111111" stroke-width="7" stroke-linecap="round"/><line x1="-46" y1="40" x2="-22" y2="40" stroke="#111111" stroke-width="7" stroke-linecap="round"/></g><path d="M259 520Q259 532 252 539Q244 546 231 546Q218 546 211 539Q204 532 204 520Q204 507 211 500Q218 493 231 493Q244 493 252 500Q259 507 259 520ZM221 517V522Q221 527 223 530Q226 534 231 534Q237 534 239 530Q242 527 242 522V517Q242 512 239 509Q237 505 231 505Q226 505 223 509Q221 512 221 517ZM299 546Q287 546 280 540Q274 535 274 525V494H290V524Q290 529 292 531Q295 534 299 534Q303 534 306 531Q308 528 308 524V494H324V525Q324 535 318 540Q311 546 299 546ZM371 507V545H354V507H337V494H387V507ZM445 509V510H429V509Q429 507 428 506Q426 504 423 504Q419 504 418 505Q416 506 416 508Q416 510 418 511Q421 512 426 513Q432 514 436 515Q440 517 443 520Q446 523 446 528Q446 537 440 542Q434 546 424 546Q412 546 405 542Q398 538 398 528H414Q414 532 416 533Q418 534 422 534Q425 534 427 534Q429 533 429 531Q429 529 427 528Q425 527 420 526Q413 525 409 523Q405 522 402 519Q399 515 399 509Q399 501 406 497Q412 493 422 493Q432 493 438 497Q444 501 445 509ZM461 545V494H477V545ZM544 520Q544 545 517 545H495V494H517Q544 494 544 520ZM511 533H517Q527 533 527 522V517Q527 506 517 506H511ZM558 494H602V506H575V513H598V525H575V533H603V545H558ZM678 507V545H661V507H645V494H694V507ZM742 545V526H724V545H708V494H724V513H742V494H759V545ZM776 494H820V506H792V513H816V525H792V533H820V545H776Z" fill="#111111"/><path d="M190 685V650Q190 644 190 637Q191 630 191 626Q192 621 192 620H192L174 685H150L132 620H131Q131 621 132 626Q132 630 133 637Q134 644 134 650V685H105V589H149L163 644H164L178 589H221V685ZM341 637Q341 661 328 674Q314 687 289 687Q264 687 251 674Q237 661 237 637Q237 612 251 600Q264 587 289 587Q314 587 328 600Q341 612 341 637ZM269 632V641Q269 652 274 658Q279 664 289 664Q299 664 304 658Q310 652 310 641V632Q310 622 304 616Q299 610 289 610Q279 610 274 616Q269 622 269 632ZM415 613V685H384V613H353V589H447V613ZM528 685V648H494V685H463V589H494V624H528V589H559V685ZM582 589H665V612H613V625H657V647H613V662H666V685H582ZM757 645 779 685H744L727 650H716V685H685V589H744Q754 589 761 593Q769 597 772 603Q776 610 776 618Q776 627 771 634Q767 641 757 645ZM736 611H716V628H736Q740 628 742 626Q745 623 745 619Q745 616 742 613Q740 611 736 611ZM805 639H792L802 613H792V589H818V612ZM920 617V618H891V618Q891 614 887 611Q884 608 878 608Q872 608 869 610Q865 612 865 614Q865 618 870 620Q874 622 884 624Q896 626 903 629Q911 631 916 637Q922 643 922 653Q922 670 911 678Q899 687 880 687Q857 687 845 679Q832 672 832 652H861Q861 660 865 662Q869 665 877 665Q883 665 887 663Q891 662 891 658Q891 655 886 653Q882 651 872 649Q861 647 853 644Q845 641 839 635Q834 629 834 618Q834 602 846 594Q858 587 877 587Q895 587 907 594Q919 602 920 617Z" fill="#111111"/><path d="M352 785 373 825H339L322 790H310V825H279V729H338Q348 729 356 733Q363 737 367 743Q371 750 371 758Q371 767 366 774Q361 781 352 785ZM330 751H310V768H330Q334 768 337 766Q339 763 339 759Q339 756 337 753Q334 751 330 751ZM492 777Q492 801 478 814Q465 827 440 827Q415 827 402 814Q388 801 388 777Q388 752 402 740Q415 727 440 727Q465 727 478 740Q492 752 492 777ZM420 772V781Q420 792 425 798Q430 804 440 804Q450 804 455 798Q460 792 460 781V772Q460 762 455 756Q450 750 440 750Q430 750 425 756Q420 762 420 772ZM613 777Q613 801 599 814Q586 827 561 827Q536 827 522 814Q509 801 509 777Q509 752 522 740Q536 727 561 727Q586 727 599 740Q613 752 613 777ZM540 772V781Q540 792 546 798Q551 804 561 804Q571 804 576 798Q581 792 581 781V772Q581 762 576 756Q571 750 561 750Q551 750 546 756Q540 762 540 772ZM716 825V790Q716 784 717 777Q717 770 718 766Q718 761 718 760H718L700 825H676L658 760H657Q657 761 658 766Q659 770 659 777Q660 784 660 790V825H631V729H675L690 784H690L705 729H747V825Z" fill="#111111"/></svg>
+
+<nav class="nav" aria-label="Main">
+<div class="wrap">
+<a class="brand" href="#top">Outside the Mother's Room</a>
+<ul>
+<li><a href="#watch">Watch</a></li>
+<li><a href="#cast">Cast</a></li>
+<li><a href="#shop">Shop</a></li>
+<li><a class="cta" href="https://www.youtube.com/@outsidethemothersroom" target="_blank" rel="noopener">Subscribe</a></li>
+</ul>
+</div>
+</nav>
+
+<header class="hero" id="top">
+<div class="wrap">
+<div>
+<span class="eyebrow">New episode every day</span>
 <h1>Outside the Mother's Room</h1>
 <p class="tag">Inside: the moms. Outside: total chaos.</p>
-<p class="lead">An animated comedy about the 15 minutes every new parent knows. Inside the mall's mother's room, strangers become best friends. Outside, the dads were told to "just wait here." New episode every day.</p>
+<p class="lead">An animated comedy about the 15 minutes every new parent knows. Inside the mall's mother's room, strangers become best friends. Outside, the dads were told to "just wait here."</p>
+<div class="btns">
+<a class="btn btn-p" href="https://www.youtube.com/@outsidethemothersroom" target="_blank" rel="noopener">&#9654; Watch on YouTube</a>
+<a class="btn btn-w" href="#cast">Meet the cast</a>
+</div>
+</div>
+<svg xmlns="http://www.w3.org/2000/svg" class="logo" role="img" aria-label="Outside the Mother's Room logo" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="#FFE10A"/><g transform="translate(512,300) rotate(0) scale(0.882)"><circle cx="0" cy="0" r="170" fill="#7A2FF0" stroke="#111111" stroke-width="14"/><path d="M-92,-30 A34,34 0 0 0 -24,-30 Z" fill="#FFFFFF" stroke="#111111" stroke-width="10" stroke-linejoin="round"/><circle cx="-58" cy="-18" r="11" fill="#111111"/><path d="M-90,-30 L-26,-30" stroke="#111111" stroke-width="12" stroke-linecap="round"/><path d="M24,-30 A34,34 0 0 0 92,-30 Z" fill="#FFFFFF" stroke="#111111" stroke-width="10" stroke-linejoin="round"/><circle cx="58" cy="-18" r="11" fill="#111111"/><path d="M26,-30 L90,-30" stroke="#111111" stroke-width="12" stroke-linecap="round"/><path d="M-86,10 Q-58,24 -30,10" fill="none" stroke="#111111" stroke-width="7" stroke-linecap="round" opacity="0.8"/><path d="M30,10 Q58,24 86,10" fill="none" stroke="#111111" stroke-width="7" stroke-linecap="round" opacity="0.8"/><path d="M-96,-66 Q-62,-82 -28,-70" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round"/><path d="M26,-86 Q62,-108 98,-84" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round"/><path d="M-52,74 Q8,104 66,56" fill="none" stroke="#111111" stroke-width="13" stroke-linecap="round"/><path d="M58,48 Q72,58 68,74" fill="none" stroke="#111111" stroke-width="10" stroke-linecap="round"/><path d="M128,-92 Q146,-60 128,-50 Q110,-60 128,-92 Z" fill="#FFFFFF" stroke="#111111" stroke-width="7" stroke-linejoin="round"/></g><g transform="translate(300,200) rotate(-10) scale(0.8)"><polyline points="-30,-50 10,-14 -14,4 30,50" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(724,200) rotate(10) scale(0.8)"><polyline points="-30,-50 10,-14 -14,4 30,50" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(268,330) rotate(-25) scale(0.48)"><circle cx="0" cy="-70" r="34" fill="none" stroke="#111111" stroke-width="12"/><ellipse cx="0" cy="-8" rx="78" ry="44" fill="#7A2FF0" stroke="#111111" stroke-width="10"/><circle cx="0" cy="-10" r="16" fill="#FFE10A" stroke="#111111" stroke-width="7"/><path d="M-22,36 Q-26,88 0,92 Q26,88 22,36 Z" fill="#FFFFFF" stroke="#111111" stroke-width="10" stroke-linejoin="round"/></g><g transform="translate(758,335) rotate(18) scale(0.45)"><path d="M-12,-118 Q0,-150 12,-118 L18,-92 L-18,-92 Z" fill="#FFFFFF" stroke="#111111" stroke-width="10" stroke-linejoin="round"/><rect x="-38" y="-96" width="76" height="30" rx="10" fill="#7A2FF0" stroke="#111111" stroke-width="10"/><rect x="-46" y="-66" width="92" height="170" rx="28" fill="#FFFFFF" stroke="#111111" stroke-width="10"/><rect x="-38" y="10" width="76" height="86" rx="20" fill="#F2E9FF" stroke="none"/><line x1="-46" y1="-20" x2="-22" y2="-20" stroke="#111111" stroke-width="7" stroke-linecap="round"/><line x1="-46" y1="10" x2="-14" y2="10" stroke="#111111" stroke-width="7" stroke-linecap="round"/><line x1="-46" y1="40" x2="-22" y2="40" stroke="#111111" stroke-width="7" stroke-linecap="round"/></g><path d="M259 520Q259 532 252 539Q244 546 231 546Q218 546 211 539Q204 532 204 520Q204 507 211 500Q218 493 231 493Q244 493 252 500Q259 507 259 520ZM221 517V522Q221 527 223 530Q226 534 231 534Q237 534 239 530Q242 527 242 522V517Q242 512 239 509Q237 505 231 505Q226 505 223 509Q221 512 221 517ZM299 546Q287 546 280 540Q274 535 274 525V494H290V524Q290 529 292 531Q295 534 299 534Q303 534 306 531Q308 528 308 524V494H324V525Q324 535 318 540Q311 546 299 546ZM371 507V545H354V507H337V494H387V507ZM445 509V510H429V509Q429 507 428 506Q426 504 423 504Q419 504 418 505Q416 506 416 508Q416 510 418 511Q421 512 426 513Q432 514 436 515Q440 517 443 520Q446 523 446 528Q446 537 440 542Q434 546 424 546Q412 546 405 542Q398 538 398 528H414Q414 532 416 533Q418 534 422 534Q425 534 427 534Q429 533 429 531Q429 529 427 528Q425 527 420 526Q413 525 409 523Q405 522 402 519Q399 515 399 509Q399 501 406 497Q412 493 422 493Q432 493 438 497Q444 501 445 509ZM461 545V494H477V545ZM544 520Q544 545 517 545H495V494H517Q544 494 544 520ZM511 533H517Q527 533 527 522V517Q527 506 517 506H511ZM558 494H602V506H575V513H598V525H575V533H603V545H558ZM678 507V545H661V507H645V494H694V507ZM742 545V526H724V545H708V494H724V513H742V494H759V545ZM776 494H820V506H792V513H816V525H792V533H820V545H776Z" fill="#111111"/><path d="M190 685V650Q190 644 190 637Q191 630 191 626Q192 621 192 620H192L174 685H150L132 620H131Q131 621 132 626Q132 630 133 637Q134 644 134 650V685H105V589H149L163 644H164L178 589H221V685ZM341 637Q341 661 328 674Q314 687 289 687Q264 687 251 674Q237 661 237 637Q237 612 251 600Q264 587 289 587Q314 587 328 600Q341 612 341 637ZM269 632V641Q269 652 274 658Q279 664 289 664Q299 664 304 658Q310 652 310 641V632Q310 622 304 616Q299 610 289 610Q279 610 274 616Q269 622 269 632ZM415 613V685H384V613H353V589H447V613ZM528 685V648H494V685H463V589H494V624H528V589H559V685ZM582 589H665V612H613V625H657V647H613V662H666V685H582ZM757 645 779 685H744L727 650H716V685H685V589H744Q754 589 761 593Q769 597 772 603Q776 610 776 618Q776 627 771 634Q767 641 757 645ZM736 611H716V628H736Q740 628 742 626Q745 623 745 619Q745 616 742 613Q740 611 736 611ZM805 639H792L802 613H792V589H818V612ZM920 617V618H891V618Q891 614 887 611Q884 608 878 608Q872 608 869 610Q865 612 865 614Q865 618 870 620Q874 622 884 624Q896 626 903 629Q911 631 916 637Q922 643 922 653Q922 670 911 678Q899 687 880 687Q857 687 845 679Q832 672 832 652H861Q861 660 865 662Q869 665 877 665Q883 665 887 663Q891 662 891 658Q891 655 886 653Q882 651 872 649Q861 647 853 644Q845 641 839 635Q834 629 834 618Q834 602 846 594Q858 587 877 587Q895 587 907 594Q919 602 920 617Z" fill="#111111"/><path d="M352 785 373 825H339L322 790H310V825H279V729H338Q348 729 356 733Q363 737 367 743Q371 750 371 758Q371 767 366 774Q361 781 352 785ZM330 751H310V768H330Q334 768 337 766Q339 763 339 759Q339 756 337 753Q334 751 330 751ZM492 777Q492 801 478 814Q465 827 440 827Q415 827 402 814Q388 801 388 777Q388 752 402 740Q415 727 440 727Q465 727 478 740Q492 752 492 777ZM420 772V781Q420 792 425 798Q430 804 440 804Q450 804 455 798Q460 792 460 781V772Q460 762 455 756Q450 750 440 750Q430 750 425 756Q420 762 420 772ZM613 777Q613 801 599 814Q586 827 561 827Q536 827 522 814Q509 801 509 777Q509 752 522 740Q536 727 561 727Q586 727 599 740Q613 752 613 777ZM540 772V781Q540 792 546 798Q551 804 561 804Q571 804 576 798Q581 792 581 781V772Q581 762 576 756Q571 750 561 750Q551 750 546 756Q540 762 540 772ZM716 825V790Q716 784 717 777Q717 770 718 766Q718 761 718 760H718L700 825H676L658 760H657Q657 761 658 766Q659 770 659 777Q660 784 660 790V825H631V729H675L690 784H690L705 729H747V825Z" fill="#111111"/></svg>
+</div>
+</header>
 
-<section class="card" aria-labelledby="watch">
-<h2 id="watch">Watch the chaos</h2>
-<div class="links">
-<a href="https://www.youtube.com/@outsidethemothersroom" target="_blank" rel="noopener">YouTube</a>
-<a href="https://www.instagram.com/outsidethemothersroom" target="_blank" rel="noopener">Instagram</a>
-<a href="https://www.tiktok.com/@outsidethemothersroom" target="_blank" rel="noopener">TikTok</a>
-<a href="https://www.facebook.com/1397636133442521" target="_blank" rel="noopener">Facebook</a>
+<section class="alt" id="watch" aria-labelledby="watch-h">
+<div class="wrap">
+<div class="head">
+<h2 id="watch-h">Watch the chaos</h2>
+<p>Short episodes, posted daily. Pick your platform.</p>
+</div>
+<div class="platforms">
+<a href="https://www.youtube.com/@outsidethemothersroom" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0000"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg><b>YouTube</b><span>Full episodes &amp; Shorts</span></a>
+<a href="https://www.instagram.com/outsidethemothersroom" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#C13584"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="#fff"/></svg><b>Instagram</b><span>Reels &amp; behind the scenes</span></a>
+<a href="https://www.tiktok.com/@outsidethemothersroom" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="6" fill="#111"/><path d="M13 5v9.2a2.6 2.6 0 1 1-2.2-2.6V9.4a4.8 4.8 0 1 0 4.4 4.8V9.6a5.4 5.4 0 0 0 3 .9V8.3A3 3 0 0 1 15.2 5z" fill="#fff"/></svg><b>TikTok</b><span>Quick daily clips</span></a>
+<a href="https://www.facebook.com/1397636133442521" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1877F2"/><path d="M13.2 20v-6.3h2.1l.3-2.5h-2.4V9.6c0-.7.2-1.2 1.2-1.2h1.3V6.2a17 17 0 0 0-1.9-.1c-1.9 0-3.2 1.2-3.2 3.3v1.8H8.5v2.5h2.1V20z" fill="#fff"/></svg><b>Facebook</b><span>Episodes &amp; community</span></a>
+</div>
 </div>
 </section>
 
-<section class="card" aria-labelledby="cast">
-<h2 id="cast">Meet the cast</h2>
-<div class="stars">
-<figure><img src="https://cdn.lupa.art/processed/2632be5a-854d-48a4-b301-f1a7cbddc440/ad93ad51-8a41-4c1c-ae24-ac096050e80a.png" alt="Abe, a bearded new dad in a black turtleneck" loading="lazy"><figcaption><b>Abe</b>New dad. Told to wait outside. Never just waits.</figcaption></figure>
-<figure><img src="https://cdn.lupa.art/processed/2632be5a-854d-48a4-b301-f1a7cbddc440/ab5f28e6-04fa-47df-bb52-ea4c756997d9.png" alt="Eva, a first-time mom in a denim jacket and black glasses" loading="lazy"><figcaption><b>Eva</b>First-time mom. Has read every parenting article ever written.</figcaption></figure>
-<figure><img src="https://cdn.lupa.art/processed/2632be5a-854d-48a4-b301-f1a7cbddc440/d6fe7faa-1302-47b4-94fb-3179f70c8da2.png" alt="Ivar, a wide-eyed baby in a bear-ear beanie" loading="lazy"><figcaption><b>Ivar</b>The baby. Huge eyes. Bigger opinions.</figcaption></figure>
+<section id="cast" aria-labelledby="cast-h">
+<div class="wrap">
+<div class="head">
+<h2 id="cast-h">Meet the cast</h2>
+<p>One mall, one mother's room, and the people on both sides of the door.</p>
 </div>
+
+<p class="group">The new family</p>
 <div class="cast">
-<div><b>Ray</b>Dad of three. Owns three strollers. Has seen everything.</div>
-<div><b>Jess</b>Second baby. Calm, dry, unbothered.</div>
-<div><b>Denise</b>Baby number four. Nothing surprises her.</div>
+<figure><img src="img/abe.webp" alt="Abe, a bearded new dad in a black turtleneck, looking panicked" width="354" height="480" loading="lazy"><figcaption><b>Abe</b><span class="role">New dad</span><p>Told to wait outside. Never just waits.</p></figcaption></figure>
+<figure><img src="img/eva.webp" alt="Eva, a first-time mom in a denim jacket holding a crying baby" width="356" height="480" loading="lazy"><figcaption><b>Eva</b><span class="role">First-time mom &middot; Abe's wife</span><p>Has read every parenting article ever written. Still has questions.</p></figcaption></figure>
+<figure><img src="img/ivar.webp" alt="Ivar, a wide-eyed baby in a knit beanie" width="354" height="480" loading="lazy"><figcaption><b>Ivar</b><span class="role">Abe &amp; Eva's baby</span><p>Huge eyes. Bigger opinions.</p></figcaption></figure>
+</div>
+
+<p class="group">The regulars</p>
+<div class="cast">
+<figure><img src="img/jess.webp" alt="Jess, a blonde mom in a green cardigan" width="354" height="482" loading="lazy"><figcaption><b>Jess</b><span class="role">Mom of two</span><p>Dry humor, zero panic. She's done this before.</p></figcaption></figure>
+<figure><img src="img/denise.webp" alt="Denise, a smiling mom with curly hair in a red sweater, checking her phone" width="356" height="482" loading="lazy"><figcaption><b>Denise</b><span class="role">Mom of four</span><p>The unofficial "mom" of the mother's room. Nothing surprises her.</p></figcaption></figure>
+<figure><img src="img/ray.webp" alt="Ray, a smiling dad in a plaid shirt" width="354" height="482" loading="lazy"><figcaption><b>Ray</b><span class="role">Father of triplets</span><p>Three babies, three strollers. Has seen everything.</p></figcaption></figure>
+</div>
 </div>
 </section>
 
-<section class="card" aria-labelledby="shop">
+<section class="alt" aria-labelledby="premise-h">
+<div class="wrap">
+<div class="head">
+<h2 id="premise-h">The show</h2>
+</div>
+<div class="premise">
+<div><h3>Inside</h3><p>Feeding, burping, and oversharing. The moms swap survival tips with strangers who become best friends in 15 minutes.</p></div>
+<div><h3>Outside</h3><p>The dads hold the bags, guard the strollers, and slowly lose control of a very simple task.</p></div>
+<div><h3>Every day</h3><p>A new short episode daily. Animated with AI tools, written for anyone who has ever waited outside that door.</p></div>
+</div>
+</div>
+</section>
+
+<section id="shop" aria-labelledby="shop-h">
+<div class="wrap">
+<div class="shop">
+<div>
 <span class="pill">Coming soon</span>
-<h2 id="shop">The shop</h2>
-<p>Gear for parents who survived the mother's room (and the dads who waited outside). Want to know when it opens? Email us at <a class="mail" href="mailto:outsidethemothersroom@gmail.com?subject=Tell%20me%20when%20the%20shop%20opens">outsidethemothersroom@gmail.com</a>.</p>
+<h2 id="shop-h">The shop</h2>
+<p>Gear for parents who survived the mother's room (and the dads who waited outside). Want to know when it opens?</p>
+</div>
+<a class="btn" href="mailto:outsidethemothersroom@gmail.com?subject=Tell%20me%20when%20the%20shop%20opens">Notify me</a>
+</div>
+</div>
 </section>
 
 <footer>
-<p>Contact: <a class="mail" href="mailto:outsidethemothersroom@gmail.com">outsidethemothersroom@gmail.com</a></p>
-<p>Made with AI animation tools. All characters and places are fictional.</p>
-<p>&copy; 2026 Outside the Mother's Room</p>
+<div class="wrap">
+<div>
+<p>Contact: <a href="mailto:outsidethemothersroom@gmail.com">outsidethemothersroom@gmail.com</a></p>
+<small>Made with AI animation tools. All characters and places are fictional.</small>
+</div>
+<small>&copy; 2026 Outside the Mother's Room</small>
+</div>
 </footer>
-</main>
+
 </body>
 </html>
